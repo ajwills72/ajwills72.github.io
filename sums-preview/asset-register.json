@@ -1,0 +1,112 @@
+{
+  "assets": [
+    {
+      "url": "https://www.plymouth.ac.uk/rails/active_storage/blobs/proxy/BAh7BkkiC19yYWlscwY6BkVUewdJIglkYXRhBjsAVGkCdY5JIghwdXIGOwBUSSIMYmxvYl9pZAY7AEY=--7d41f3694b5d7d989eef4cd910db7e40122ee56b/SUMS_Narrative_Oct_2018__2_.pdf",
+      "file": "assets/4a6d8c0b-SUMS_Narrative_Oct_2018__2_.pdf",
+      "bytes": 1687470,
+      "sha256": "d2a330382857a5783736aca6d08c84d3dc40d701f8a66d251acb96e22ca79013"
+    },
+    {
+      "url": "https://d3bpgcke55gfwt.cloudfront.net/rails/active_storage/representations/proxy/BAh7BkkiC19yYWlscwY6BkVUewdJIglkYXRhBjsAVGkCH8pJIghwdXIGOwBUSSIMYmxvYl9pZAY7AEY=--96ef2fc15b99edc4d5ad60deb1bbf2e00bfa9d64/BAh7BkkiC19yYWlscwY6BkVUewdJIglkYXRhBjsAVHsIOgtmb3JtYXRJIghqcGcGOwBUOhRyZXNpemVfdG9fbGltaXRbB2kCWAJpAiwBOgpzYXZlcnsJOhNzdWJzYW1wbGVfbW9kZUkiB29uBjsAVDoKc3RyaXBUOg5pbnRlcmxhY2VUOgxxdWFsaXR5aVBJIghwdXIGOwBUSSIOdmFyaWF0aW9uBjsARg==--8fa3151abffb10afa37654c6edde31bdfcd6f842/Standing-frame.jpg",
+      "file": "assets/07030be7-Standing-frame.jpg",
+      "bytes": 12819,
+      "sha256": "4c17bcab2f1de09f85944d7b4ba815aafb5f98e1bd1ec1369377dce733eed0d4"
+    },
+    {
+      "url": "https://www.plymouth.ac.uk/rails/active_storage/blobs/proxy/BAh7BkkiC19yYWlscwY6BkVUewdJIglkYXRhBjsAVGkCOVZJIghwdXIGOwBUSSIMYmxvYl9pZAY7AEY=--dcfa02eb964e48daf17687977617cf8ac11c3034/Ordering_frames_-_sizes.pdf",
+      "file": "assets/ad07f78b-Ordering_frames_-_sizes.pdf",
+      "bytes": 261141,
+      "sha256": "16d73ae90e1e7c96fbf722d254e32c01d0ee90b0c7942c8a864a13e48fa59555"
+    },
+    {
+      "url": "https://www.plymouth.ac.uk/rails/active_storage/blobs/proxy/BAh7BkkiC19yYWlscwY6BkVUewdJIglkYXRhBjsAVGkCwYBJIghwdXIGOwBUSSIMYmxvYl9pZAY7AEY=--8891f19170e04c4e86a85f19faf0bac9d5a48b4d/Special_order_form_template_for_Oswestry_standing_frame.pdf",
+      "file": "assets/ee9fb2a3-Special_order_form_template_for_Oswestry_standing_frame.pdf",
+      "bytes": 414541,
+      "sha256": "59aace5fc4a8f837a071446ab1b192cd2b8ec49f02a928895065f2129376ee57"
+    },
+    {
+      "url": "https://d3bpgcke55gfwt.cloudfront.net/rails/active_storage/blobs/proxy/BAh7BkkiC19yYWlscwY6BkVUewdJIglkYXRhBjsAVGkCIcpJIghwdXIGOwBUSSIMYmxvYl9pZAY7AEY=--2028e63779a804d6d9d0f286aa5d1a74098158ee/Clip3.jpg",
+      "file": "assets/684943e9-Clip3.jpg",
+      "bytes": 324482,
+      "sha256": "81b19db9e0d30d5a32680ad65ba98e269c82b936e278714d12bb8101d6aea369"
+    },
+    {
+      "url": "https://d3bpgcke55gfwt.cloudfront.net/rails/active_storage/blobs/proxy/BAh7BkkiC19yYWlscwY6BkVUewdJIglkYXRhBjsAVGkCI8pJIghwdXIGOwBUSSIMYmxvYl9pZAY7AEY=--2d21a447dde090c7c606996bb06c56a6dbb1b328/Oswestry-2.jpg",
+      "file": "assets/15941234-Oswestry-2.jpg",
+      "bytes": 52453,
+      "sha256": "aaae433ec6f368ca0d7049268785d9c6a0c83669c8dfba1f405c90733b1ea242"
+    },
+    {
+      "url": "https://d3bpgcke55gfwt.cloudfront.net/rails/active_storage/blobs/proxy/BAh7BkkiC19yYWlscwY6BkVUewdJIglkYXRhBjsAVGkDcekBSSIIcHVyBjsAVEkiDGJsb2JfaWQGOwBG--fb26e65749c1970bc351a5fdf3ef153438e0d13a/When-More-Help-is-Required-to-Stand-in-the-Oswestry-Standing-Frame-0-33-screenshot.jpg",
+      "file": "assets/9f85fd0b-When-More-Help-is-Required-to-Stand-in-the-Oswestry-Standing-Frame-0-33-screenshot.jpg",
+      "bytes": 134964,
+      "sha256": "8657f516068fcb3d6286f5d60b7945cab9d9de3a111e6745acb215a16d046ebe"
+    },
+    {
+      "url": "https://d3bpgcke55gfwt.cloudfront.net/rails/active_storage/blobs/proxy/BAh7BkkiC19yYWlscwY6BkVUewdJIglkYXRhBjsAVGkDc+kBSSIIcHVyBjsAVEkiDGJsb2JfaWQGOwBG--0727a0a8f8cb9335cc2f4c1d321e57a8b2b07ec4/SUMS-video-still.jpg",
+      "file": "assets/53b5b17e-SUMS-video-still.jpg",
+      "bytes": 97965,
+      "sha256": "4672fba054aa73d58ca97afb7aaa43d4ad5a8a532f394c6f692b3ab9e76424cd"
+    },
+    {
+      "url": "https://d3bpgcke55gfwt.cloudfront.net/rails/active_storage/blobs/proxy/BAh7BkkiC19yYWlscwY6BkVUewdJIglkYXRhBjsAVGkDeekBSSIIcHVyBjsAVEkiDGJsb2JfaWQGOwBG--629dce259888191394aa7e290d5c01d7c301fa75/SUMS-video-shot.jpg",
+      "file": "assets/d79c3647-SUMS-video-shot.jpg",
+      "bytes": 113123,
+      "sha256": "4a20d6b791268d7f03c918d68f3644e623faf316376c6bc499c2513bd14d8d96"
+    },
+    {
+      "url": "https://www.plymouth.ac.uk/rails/active_storage/blobs/proxy/BAh7BkkiC19yYWlscwY6BkVUewdJIglkYXRhBjsAVGkCX1ZJIghwdXIGOwBUSSIMYmxvYl9pZAY7AEY=--08075e6b444bb3b6cd200ea3003504fe2a4843af/How_to_use_the_Oswestry_standing_frame_2021.pdf",
+      "file": "assets/aca47c6e-How_to_use_the_Oswestry_standing_frame_2021.pdf",
+      "bytes": 1014366,
+      "sha256": "6f0fd5476c9d9f8b4588a7d4b9d2244626cfc634c2c1b2a45116f2024133ad61"
+    },
+    {
+      "url": "https://www.plymouth.ac.uk/rails/active_storage/blobs/proxy/BAh7BkkiC19yYWlscwY6BkVUewdJIglkYXRhBjsAVGkCGWBJIghwdXIGOwBUSSIMYmxvYl9pZAY7AEY=--9853eb580310c8ef9640059128b351fa9659df3e/SUMS_Protocol_BMC_Neurology_2016.pdf",
+      "file": "assets/e7b824de-SUMS_Protocol_BMC_Neurology_2016.pdf",
+      "bytes": 1695754,
+      "sha256": "9165b8b1f014f723f0aa428a469db1a345000157418b7c500699b8442a16292c"
+    },
+    {
+      "url": "https://www.plymouth.ac.uk/rails/active_storage/blobs/proxy/BAh7BkkiC19yYWlscwY6BkVUewdJIglkYXRhBjsAVGkCk1tJIghwdXIGOwBUSSIMYmxvYl9pZAY7AEY=--07762c1053c8b64ff4e2b421c05b7187ede31a39/ms-trust-wayahead-17032013__1_.pdf",
+      "file": "assets/eee2d993-ms-trust-wayahead-17032013__1_.pdf",
+      "bytes": 703256,
+      "sha256": "5ecf3a64462eab553ff1be74c8ea3e1092dc992a555f20c8b8f04f4bcd75a988"
+    },
+    {
+      "url": "https://www.plymouth.ac.uk/rails/active_storage/blobs/proxy/BAh7BkkiC19yYWlscwY6BkVUewdJIglkYXRhBjsAVGkCI15JIghwdXIGOwBUSSIMYmxvYl9pZAY7AEY=--a6ef9a3c3723d8d1a3a27ac56e1c7b91f2226a4b/Freeman_SUMS_ACPIN_London_13.5.16.pdf",
+      "file": "assets/29e0467e-Freeman_SUMS_ACPIN_London_13.5.16.pdf",
+      "bytes": 2067202,
+      "sha256": "de28d3d2031cc0939a21f20eb466b6f9f935b49ad45a55cdd720a61c39675cb9"
+    },
+    {
+      "url": "https://d3bpgcke55gfwt.cloudfront.net/rails/active_storage/representations/proxy/BAh7BkkiC19yYWlscwY6BkVUewdJIglkYXRhBjsAVGkCH8pJIghwdXIGOwBUSSIMYmxvYl9pZAY7AEY=--96ef2fc15b99edc4d5ad60deb1bbf2e00bfa9d64/BAh7BkkiC19yYWlscwY6BkVUewdJIglkYXRhBjsAVHsIOgtmb3JtYXRJIghqcGcGOwBUOhNyZXNpemVfdG9fZmlsbFsHaQKAAmkCgAI6CnNhdmVyewk6E3N1YnNhbXBsZV9tb2RlSSIHb24GOwBUOgpzdHJpcFQ6DmludGVybGFjZVQ6DHF1YWxpdHlpWkkiCHB1cgY7AFRJIg52YXJpYXRpb24GOwBG--3db00f64ece2f3fd8467c3ef7d28800942e09482/Standing-frame.jpg",
+      "file": "assets/d919c6b8-Standing-frame.jpg",
+      "bytes": 57656,
+      "sha256": "311963c7836d88689ec03acbf23505c6df37942b11dae078ba2c276ee1151963"
+    }
+  ],
+  "external": [
+    "http://bmjopen.bmj.com/cgi/content/full/bmjopen-2020-037680",
+    "http://www.tandfonline.com/doi/pdf/10.3109/09638288.2014.957790",
+    "https://realtalkms.com/",
+    "https://www.sciencedirect.com/science/article/pii/S1474442219301905",
+    "https://www.youtube.com/watch?time_continue=8&v=4mC3aYvPPOQ",
+    "https://www.youtube.com/watch?v=9lTyuDiau8Q",
+    "https://www.youtube.com/watch?v=EgKUSkq-9hg",
+    "https://www.youtube.com/watch?v=FkobfY6K1SM",
+    "https://www.youtube.com/watch?v=LNRXHRabzqc",
+    "https://www.youtube.com/watch?v=RmAxicLLxRs",
+    "https://www.youtube.com/watch?v=gQDNO5cZEFw",
+    "https://www.youtube.com/watch?v=tYgipVbtios",
+    "https://www.youtube.com/watch?v=vhWGq0QPAes",
+    "https://www.youtube.com/watch?v=x7spnfQ7Yhg",
+    "https://youtu.be/6DzhGFOcWUE",
+    "https://youtu.be/tYgipVbtios",
+    "https://youtu.be/v0-HIqZGVb0"
+  ],
+  "omitted_stock_images": [
+    "https://d3bpgcke55gfwt.cloudfront.net/rails/active_storage/blobs/proxy/BAh7BkkiC19yYWlscwY6BkVUewdJIglkYXRhBjsAVGkCpeJJIghwdXIGOwBUSSIMYmxvYl9pZAY7AEY=--ed16cf30a6b8633be6e5f764830a626b5a81436a/Epilepsy.jpg",
+    "https://d3bpgcke55gfwt.cloudfront.net/rails/active_storage/representations/proxy/BAh7BkkiC19yYWlscwY6BkVUewdJIglkYXRhBjsAVGkC1bZJIghwdXIGOwBUSSIMYmxvYl9pZAY7AEY=--4e116ec2f2a8294566f746801ec50d78d8d1b5ac/BAh7BkkiC19yYWlscwY6BkVUewdJIglkYXRhBjsAVHsIOgtmb3JtYXRJIghqcGcGOwBUOhRyZXNpemVfdG9fbGltaXRbB2kCWAJpAiwBOgpzYXZlcnsJOhNzdWJzYW1wbGVfbW9kZUkiB29uBjsAVDoKc3RyaXBUOg5pbnRlcmxhY2VUOgxxdWFsaXR5aVBJIghwdXIGOwBUSSIOdmFyaWF0aW9uBjsARg==--8fa3151abffb10afa37654c6edde31bdfcd6f842/shutterstock_137118185_resized.jpg",
+    "https://d3bpgcke55gfwt.cloudfront.net/rails/active_storage/representations/proxy/BAh7BkkiC19yYWlscwY6BkVUewdJIglkYXRhBjsAVGkDuxcBSSIIcHVyBjsAVEkiDGJsb2JfaWQGOwBG--bce70d88305a6bd8423c7137abb6726a01514ec6/BAh7BkkiC19yYWlscwY6BkVUewdJIglkYXRhBjsAVHsIOgtmb3JtYXRJIghqcGcGOwBUOhRyZXNpemVfdG9fbGltaXRbB2kCWAJpAiwBOgpzYXZlcnsJOhNzdWJzYW1wbGVfbW9kZUkiB29uBjsAVDoKc3RyaXBUOg5pbnRlcmxhY2VUOgxxdWFsaXR5aVBJIghwdXIGOwBUSSIOdmFyaWF0aW9uBjsARg==--8fa3151abffb10afa37654c6edde31bdfcd6f842/GettyImages-533610025.jpg"
+  ]
+}

@@ -2,16 +2,13 @@
 layout: post
 title: Six levels of academic contribution
 subtitle: What difference would it have made if I'd done something else for a living?
+cover-img: /assets/img/six-levels.png
 thumbnail-img: /assets/img/six-levels.png
 share-img: /assets/img/six-levels.png
 tags: [misc]
 ---
 
-I started my Ph.D. a little over thirty years ago. Had I decided at that point to do something else for a living, how much less would we now know about how people learn to categorise things?
-
-One of the problems with trying to answer this question is that, in the intervening period, quite a lot of other people have also been trying to work out how people learn to categorise things.
-
-Anyway, in the course of a rather entertaining discussion with ChatGPT about the contributions various academics (including me) had made to their respective disciplines, we came up with the following classification.
+I started my Ph.D. a little over thirty years ago. Had I decided at that point to do something else for a living, how much less would we now know? In the course of a rather entertaining discussion with ChatGPT about the contributions various academics (including me) had made to their respective disciplines, we came up with the following classification.
 
 | Level | Description | Definition |
 |:---:|:---|:---|
@@ -34,8 +31,6 @@ There are also three questions one might ask about any particular contribution.
 
 It's the last of these that I was trying to get at with my opening question. I think I'd assumed that, if you could answer it, you'd also have a pretty good answer to the question of how much of a contribution someone had made. I'm now less sure.
 
-![Two researchers on separate staircases observing the same planet.](/assets/img/six-levels.png)
-
 Imagine that, after ten years' work, you discover something that fundamentally changes our understanding of an important phenomenon. Unknown to you, someone else has spent the last ten years doing much the same thing and, by a remarkable coincidence, publishes the same discovery on the same day.
 
 Level 6, presumably. What would we know about the phenomenon ten years later had you decided to do something else for a living? Quite possibly, exactly what we know now.
@@ -55,7 +50,5 @@ For those of us who work in UK universities, there's a fairly obvious comparison
 How many 4\* papers would I have to publish to get from level 4 to level 5? I think the answer is that I could carry on publishing them indefinitely and never get there. Equally, I might get there on the basis of one paper, although it could easily take twenty years to find out.
 
 Of course, REF panels assess outputs, and it's me who's decided to ask a question about a career. But, if we're interested in what someone's contributed to our understanding of a subject, I think the six levels, together with the three questions, give a much more nuanced and realistic account than we'd get from the star ratings of their papers.
-
-For example, if I want to know whether I've got to level 5, I can at least go away and look for people who've built independent programmes of research around an idea I had. It occurs to me that I could save quite a lot of time by starting with the people who think I'm wrong.
 
 _GPT 6.3 Astra Medium helped me develop the six levels and the three questions, drafted and revised this post, and generated the accompanying illustration._
